@@ -1,4 +1,4 @@
-# 🧪 Practical Exercise — Risk Assessment for a Fictional Fintech Startup
+# Practical Exercise — Risk Assessment for a Fictional Fintech Startup
 
 > **Scenario:** *PaySwift* is a fictional early-stage fintech startup that lets users send money, pay bills, and manage a digital wallet via a mobile app. They have 12 employees, a cloud-hosted backend on AWS, and are handling real user financial data from day one.
 
